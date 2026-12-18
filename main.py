@@ -77,7 +77,6 @@ while True:
     if cv.waitKey(1) & 0xFF == 27:
         break
 
-
 camera.release()
 face_model.close()
 cv.destroyAllWindows()
